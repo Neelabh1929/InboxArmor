@@ -18,6 +18,6 @@ public class InboxArmorApplication implements CommandLineRunner {
 	@Override
 	public void run(String... Args) throws  Exception
 	{
-		System.out.println("Hello World!");
+		// System.out.println("Hello World!");
 	}
 }
